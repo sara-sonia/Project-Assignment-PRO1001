@@ -1,0 +1,128 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #faf8f3;
+  color: #222;
+}
+
+/* --- Navigation --- */
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background-color: #f8f4e6;
+  position: sticky;
+  top: 0;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: 600;
+  letter-spacing: 2px;
+}
+
+.menu-btn,
+.cart-btn {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  cursor: pointer;
+}
+
+/* --- Hero section --- */
+.hero {
+  background-image: url('images/landscape.png'); 
+  background-size: cover;
+  background-position: center;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+  position: relative;
+}
+
+.hero-content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero-title {
+ font-family: 'Frank Ruhl Libre', serif; 
+ font-weight: 300;                       
+ font-size: 200px;                       
+ margin-bottom: 1rem;
+ letter-spacing: 3px;
+}
+
+.hero-line { 
+  width: 2px; 
+  height: 150px; 
+  background-color: white; 
+  margin: 0.5rem 0; 
+  top: 0px;
+}
+
+.hero-subtitle {
+    font-family: 'Arimo', sans-serif;
+    font-weight: 400;    
+    font-size: 36px;     
+}
+
+/* --- Info cards --- */
+.info-section {
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 2rem;
+  padding: 3rem 2rem;
+  background-color: #fff;
+}
+
+.info-card {
+  background: #fff;
+  flex: 1;
+  max-width: 400px;
+  padding: 2rem;
+  text-align: center;
+  border: 1px solid #ddd;
+}
+
+.info-card img {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  margin: 1rem 0;
+}
+
+.info-card button {
+  background-color: #c53a1a;
+  color: white;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.info-card button:hover {
+  background-color: #a92e12;
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .info-section {
+    flex-direction: column;
+  }
+
+  .hero-text h1 {
+    font-size: 3rem;
+  }
+}
